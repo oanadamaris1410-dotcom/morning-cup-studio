@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Morning Cup Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav>
+
+    <div class="logo">
+      Morning Cup Studio
+    </div>
+
+    <ul>
+    <li><a href="#home">Acasă</a></li>
+    <li><a href="#products">Produse</a></li>
+    <li><a href="#benefits">Beneficii</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+
+    <li class="cart-wrapper">
+
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cart-dropdown">
+
+    <h3>Coșul tău</h3>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+      Total: <span id="cart-total">0</span> RON
+    </div>
+
+    <button class="btn checkout-btn">
+      Finalizează Comanda
+    </button>
+
+  </div>
+
+</li>
+    </ul>
+
+  </nav>
+
+  <header id="home">
+
+    <div class="hero">
+
+      <h1>Morning Cup Studio</h1>
+
+      <p>
+        Un univers online al băuturilor premium create pentru energie, focus și momente cozy
+      </p>
+
+      <a href="#products" class="btn">
+        Descoperă Produsele
+      </a>
+
+    </div>
+
+  </header>
+
+
+  
+ <section id="products">
+
+  <div class="section-title">
+    <h2>Produse</h2>
+    <p>Explorează colecțiile Morning Cup Studio.</p>
+  </div>
+
+  <div class="products-grid">
+
+    
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/1200x/16/96/43/1696430866aa0c69ad607cdc5930b925.jpg">
+
+      <h4>Ethiopia Cafea de Specialitate</h4>
+      <h5>250 gr</h5>
+
+      <p>
+        Note de degustare: zmeură, citrice, vin roșu, suc de ananas
+      </p>
+
+      <div class="price">79 RON</div>
+
+      <button class="btn" onclick="buyProduct('Ethiopia Cafea de Specialitate', 79)">
+        Cumpără
+      </button>
+
+    </div>
+
+    
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/736x/9a/50/0f/9a500f0f34676d01d7f67bbc8399af30.jpg">
+
+      <h4>Colombia Cafea de Specialitate</h4>
+      <h5>250 gr</h5>
+
+      <p>
+        Note de degustare: ciocolată cu lapte, caramel, prune coapte
+      </p>
+
+      <div class="price">82 RON</div>
+
+      <button class="btn" onclick="buyProduct('Colombia Cafea de Specialitate', 82)">
+        Cumpără
+      </button>
+
+    </div>
+
+    
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/1200x/7d/26/aa/7d26aa6d9771b51d0e44b98fc483e3b8.jpg">
+
+      <h4>Brazilia Cafea de Specialitate</h4>
+      <h5>250 gr</h5>
+
+      <p>
+        Note de degustare: vanilie, miez de nucă moale, afine
+      </p>
+
+      <div class="price">88 RON</div>
+
+      <button class="btn" onclick="buyProduct('Brazilia Cafea de Specialitate',88)">
+        Cumpără
+      </button>
+
+    </div>
+
+    
+
+    <div class="product">
+
+      <img src="https://i.pinimg.com/736x/cc/a7/a7/cca7a73a641ae94813fcf3f201228323.jpg">
+
+      <h4>Cold Brew</h4>
+      <h5>200 ml</h5>
+
+      <p>
+        Ready to drink, aromă fructată și florală, apă filtrată
+      </p>
+
+      <div class="price">39 RON</div>
+
+      <button class="btn" onclick="buyProduct('Cold Brew', 39)">
+        Cumpără
+      </button>
+
+    </div>
+
+  
+
+    <div class="product">
+
+      <img src="https://i.pinimg.com/736x/31/1f/9e/311f9e28bb4c9f82ec6c744ed234a1b1.jpg">
+
+      <h4>Pudra Matcha Ceremonială</h4>
+      <h5>80 gr</h5>
+
+      <p>
+        Matcha japoneză premium pentru latte.
+      </p>
+
+      <div class="price">115 RON</div>
+
+      <button class="btn" onclick="buyProduct('Matcha Ceremonială', 115)">
+        Cumpără
+      </button>
+
+    </div>
+
+    <div class="product">
+
+      <img src="https://i.pinimg.com/736x/70/85/67/708567c957771a67454606d75a3b8e21.jpg">
+
+      <h4>Pudra Hōjicha</h4>
+      <h5>80 gr</h5>
+
+      <p>
+        Note de nuci, caramel și ciocolată fină
+      </p>
+
+      <div class="price">125 RON</div>
+
+      <button class="btn" onclick="buyProduct('Pudra Hōjicha', 125)">
+        Cumpără
+      </button>
+
+    </div>
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/1200x/a6/07/1e/a6071e9a87bcfbe0decf019de3a9c234.jpg">
+
+      <h4>Vanilla Chai Latte</h4>
+      <h5>240 gr</h5>
+
+      <p>
+        Mix aromat cu vanilie, cardamom și scortisoara.
+      </p>
+
+      <div class="price">180 RON</div>
+
+      <button class="btn" onclick="buyProduct('Vanila Chai Latte', 180)">
+        Cumpără
+      </button>
+
+    </div>
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/1200x/84/d7/f0/84d7f0b0f8fdb7a2c8d839e9ba5c0057.jpg">
+
+      <h4>Turmeric Latte</h4>
+      <h5>200 gr</h5>
+
+      <p>
+        Pudra de turmeric, pudra de ghimbir si zahar din flori de cocos
+      </p>
+
+      <div class="price">70 RON</div>
+
+      <button class="btn" onclick="buyProduct('Turmeric Latte', 70)">
+        Cumpără
+      </button>
+
+    </div>
+
+    <div class="product">
+
+  <img src="https://i1-c.pinimg.com/1200x/c5/c2/77/c5c2771744909a2dce0200840d75c6a1.jpg">
+
+  <h4>Pudră de Sfeclă Roșie</h4>
+  <h5>200 gr</h5>
+
+  <p>
+    Superfood natural bogat în antioxidanți și energie naturală.
+  </p>
+
+  <div class="price">65 RON</div>
+
+  <button class="btn" onclick="buyProduct('Pudră de Sfeclă Roșie', 65)">
+    Cumpără
+  </button>
+
+</div>
+
+<div class="product">
+
+  <img src="https://i1-c.pinimg.com/736x/f9/65/71/f965712c7d3d4a8df6a6e79144d53051.jpg">
+
+  <h4>Blue Spirulina Latte</h4>
+  <h5>180 gr</h5>
+
+  <p>
+    Superfood vibrant bogat în antioxidanți și ingrediente detoxifiante.
+  </p>
+
+  <div class="price">95 RON</div>
+
+  <button class="btn" onclick="buyProduct('Blue Spirulina Latte', 95)">
+    Cumpără
+  </button>
+
+</div>
+
+<div class="product">
+
+  <img src="https://i1-c.pinimg.com/1200x/a1/cf/eb/a1cfeb19376501ab519bc68d660d0805.jpg">
+
+  <h4>Cacao Adaptogen Latte</h4>
+  <h5>220 gr</h5>
+
+  <p>
+    Mix premium cu cacao, ashwagandha și scorțișoară pentru relaxare și focus.
+  </p>
+
+  <div class="price">110 RON</div>
+
+  <button class="btn" onclick="buyProduct('Cacao Adaptogen Latte', 110)">
+    Cumpără
+  </button>
+
+</div>
+
+<div class="product">
+
+  <img src="https://i1-c.pinimg.com/1200x/b3/ec/7a/b3ec7a31c6d6fe156ab9682415dcb8ab.jpg">
+
+  <h4>Ginger Shot</h4>
+  <h5>100 ml</h5>
+
+  <p>
+    Shot natural cu ghimbir, lămâie și turmeric pentru energie și imunitate.
+  </p>
+
+  <div class="price">10 RON</div>
+
+  <button class="btn" onclick="buyProduct('Ginger Shot', 10)">
+    Cumpără
+  </button>
+
+</div>
+
+  </div>
+
+</section>
+
+<section id="benefits">
+
+  <div class="section-title">
+    <h2>Beneficiile Băuturilor</h2>
+
+    <p>
+      Descoperă beneficiile fiecărei băuturi înainte să alegi produsul potrivit pentru tine.
+    </p>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/736x/ba/81/49/ba8149d68c42e9af24d8883eb98bea62.jpg">
+
+      <h4>Cafea de Specialitate</h4>
+
+      <p>
+        Cafeaua de specialitate este bogată în antioxidanți și oferă energie naturală,
+        claritate mentală și focus.
+      </p>
+
+      <p>
+        Boabele provenite din ferme premium au un gust mai curat,
+        mai complex și un conținut ridicat de compuși aromatici.
+      </p>
+
+    </div>
+
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/736x/90/27/ec/9027ec37a3c2ee1ebf7a8094b4db6868.jpg">
+
+      <h4>Matcha</h4>
+
+      <p>
+        Matcha oferă energie calmă datorită combinației dintre cafeină și L-theanine.
+      </p>
+
+      <p>
+        Ajută concentrarea, reduce stresul și este una dintre cele mai bogate surse de antioxidanți.
+      </p>
+
+    </div>
+
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/736x/6a/21/27/6a212742b121625f59bfd276f3f54c89.jpg">
+
+      <h4>Chai Latte</h4>
+
+      <p>
+        Condimentele precum scorțișoara, cardamomul și ghimbirul susțin digestia și circulația.
+      </p>
+
+      <p>
+        Este băutura perfectă pentru o atmosferă cozy și relaxantă.
+      </p>
+
+    </div>
+
+
+    <div class="product">
+
+      <img src="https://i.pinimg.com/736x/d1/1d/48/d11d48aef793cb40fb0213a1dbed2e1b.jpg">
+
+      <h4>Turmeric Latte</h4>
+
+      <p>
+        Turmericul este cunoscut pentru proprietățile antiinflamatoare și antioxidante.
+      </p>
+
+      <p>
+        Golden latte susține sistemul imunitar și oferă o stare de confort și relaxare.
+      </p>
+
+    </div>
+
+    <div class="product">
+
+      <img src="https://i1-c.pinimg.com/736x/2e/9d/29/2e9d29fcd6e164d2c42c4eed21ca5629.jpg">
+
+      <h4>Hojicha</h4>
+
+      <p>
+        Hojicha este un ceai japonez prăjit cu aromă fină de caramel și nuci.
+      </p>
+
+      <p>
+        Are conținut redus de cafeină și este ideal pentru seară sau momente de relaxare.
+      </p>
+
+    </div>
+
+     <div class="product">
+
+    <img src="https://i1-c.pinimg.com/1200x/ef/b1/6a/efb16a35464a20c05e6a31bf6d31bd3a.jpg">
+
+    <h4>Pudră de Sfeclă Roșie</h4>
+
+     <p>
+       Sfecla roșie susține circulația și nivelul de energie datorită conținutului ridicat de nitrați naturali.
+     </p>
+
+      <p>
+       Este ideală pentru focus, performanță fizică și băuturi latte vibrante și sănătoase.
+     </p>
+
+</div>   
+
+
+<div class="product">
+
+  <img src="https://i1-c.pinimg.com/1200x/44/ee/9b/44ee9b9bb8b0ea50d810f08c58cb7272.jpg">
+
+  <h4>Blue Spirulina Latte</h4>
+
+  <p>
+    Blue spirulina este bogată în antioxidanți și ajută detoxifierea organismului.
+  </p>
+
+  <p>
+    Susține energia naturală, imunitatea și oferă o stare de wellbeing și revitalizare.
+  </p>
+
+</div>
+
+
+<div class="product">
+
+  <img src="https://i1-c.pinimg.com/736x/5c/41/06/5c4106b790118861de3640c028b332cb.jpg">
+
+  <h4>Cacao Adaptogen Latte</h4>
+
+  <p>
+    Cacaoa și adaptogenii precum ashwagandha ajută la reducerea stresului și susțin concentrarea.
+  </p>
+
+  <p>
+    Perfect pentru relaxare, echilibru și energie calmă pe parcursul zilei.
+  </p>
+
+</div>
+
+
+<div class="product">
+
+  <img src="https://i.pinimg.com/736x/90/3c/c3/903cc38eea779aa306ab7c197177a362.jpg">
+
+  <h4>Ginger Shot</h4>
+
+  <p>
+    Ghimbirul susține sistemul imunitar și ajută digestia datorită proprietăților antiinflamatoare.
+  </p>
+
+  <p>
+    Perfect pentru energie naturală, focus și revitalizare în fiecare dimineață.
+  </p>
+
+</div>
+
+  </div>
+
+</section>
+
+<section id="about">
+
+  <div class="section-title">
+    <h2>About Us</h2>
+
+    <p>
+      Descoperă universul băuturilor premium create pentru focus, energie și relaxare.
+    </p>
+  </div>
+
+  <div class="about">
+
+    <img src="https://i1-c.pinimg.com/1200x/13/d9/42/13d942e22684d035f54f9c31cc87d55d.jpg">
+
+    <div>
+
+      <h3>
+        Mai mult decât o băutură.
+      </h3>
+
+      <p>
+  Morning Cup Studio a început acum 2 ani din dorința de a descoperi băuturi premium
+  care să ofere corpului resurse naturale pentru energie, focus, relaxare și wellbeing.
+</p>
+
+<br>
+
+<p>
+  Am căutat atent cafea de specialitate, matcha ceremonială, superfoods și ingrediente
+  din diferite regiuni ale lumii pentru a găsi produse potrivite pentru fiecare moment al zilei și pentru diferite stări ale corpului.
+</p>
+
+<br>
+
+<p>
+  Astăzi, Morning Cup Studio înseamnă mai mult decât băuturi —
+  este un spațiu dedicat ingredientelor curate și experiențelor create pentru echilibru și inspirație.
+</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <div class="section-title">
+    <h2>Contact</h2>
+
+    <p>
+      Pentru întrebări, colaborări sau comenzi, ne poți contacta oricând.
+    </p>
+  </div>
+
+  <div class="contact-container">
+
+    <div>
+
+      <h3>Morning Cup Studio</h3>
+
+      <br>
+
+      <p><strong>Email:</strong> hello@morningcupstudio.com</p>
+
+      <br>
+
+      <p><strong>Instagram:</strong> @morningcupstudio</p>
+
+      <br>
+
+      <p><strong>Telefon:</strong> +40 712 345 678</p>
+
+      <br>
+
+      <p><strong>Locație:</strong> Timișoara, România</p>
+
+    </div>
+
+    <form>
+
+      <input type="text" placeholder="Numele tău">
+
+      <input type="email" placeholder="Email">
+
+      <textarea placeholder="Mesajul tău"></textarea>
+
+   <button type="submit" class="btn">
+         Trimite Mesajul
+  </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

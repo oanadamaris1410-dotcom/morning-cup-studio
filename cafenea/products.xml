@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="products.xsl"?>
+
+<shop>
+
+  <brand>Morning Cup Studio</brand>
+
+  <products>
+
+    <product>
+
+      <name>Etiopia Yirgacheffe</name>
+
+      <category>
+        Cafea de Specialitate
+      </category>
+
+      <price>79 RON</price>
+
+      <description>
+        Cafea florală cu note de citrice și caramel.
+      </description>
+
+    </product>
+
+    <product>
+
+      <name>Matcha Ceremonială</name>
+
+      <category>Matcha</category>
+
+      <price>95 RON</price>
+
+      <description>
+        Matcha japoneză premium pentru latte și ritualuri zen.
+      </description>
+
+    </product>
+
+    <product>
+
+      <name>Chai Latte Blend</name>
+
+      <category>Chai Latte</category>
+
+      <price>55 RON</price>
+
+      <description>
+        Mix aromat cu scorțișoară, cardamom și ghimbir.
+      </description>
+
+    </product>
+
+  </products>
+
+</shop>
